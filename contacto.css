@@ -577,6 +577,31 @@ body {
     background: #ff6b35;
 }
 
+/* Contact Social Links */
+.contact-social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.contact-social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #333;
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.contact-social-link:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+    color: #0066cc;
+}
+
 .footer-bottom {
     text-align: center;
     padding-top: 2rem;
