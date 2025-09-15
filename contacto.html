@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Banco Nacional</title>
+    <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🏦</div>
+                Banco Nacional
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a href="prestamos.html">Préstamos</a></li>
+                    <li class="nav-item"><a href="inversiones.html">Inversiones</a></li>
+                    <li class="nav-item"><a href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="active">Contacto</a></li>
+                    <li class="nav-item"><a href="#" class="login-btn">Ingresar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Estamos aquí para ayudarte</h1>
+            <p class="page-subtitle">Múltiples canales de atención disponibles las 24 horas del día, los 7 días de la semana</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container animate-on-scroll">
+                    <h2 class="form-title">Envíanos un mensaje</h2>
+                    
+                    <div class="success-message" id="successMessage">
+                        ¡Mensaje enviado correctamente! Nos pondremos en contacto contigo pronto.
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="firstName">Nombres *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <div class="error-message" id="firstNameError">Este campo es obligatorio</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="lastName">Apellidos *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <div class="error-message" id="lastNameError">Este campo es obligatorio</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico *</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="error-message" id="emailError">Ingrese un email válido</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Teléfono *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <div class="error-message" id="phoneError">Ingrese un teléfono válido</div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Seleccione un tema</option>
+                                <option value="cuentas">Cuentas y Tarjetas</option>
+                                <option value="prestamos">Préstamos</option>
+                                <option value="inversiones">Inversiones</option>
+                                <option value="reclamos">Reclamos</option>
+                                <option value="sugerencias">Sugerencias</option>
+                                <option value="otros">Otros</option>
+                            </select>
+                            <div class="error-message" id="subjectError">Seleccione un asunto</div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" placeholder="Describe tu consulta o solicitud..." required></textarea>
+                            <div class="error-message" id="messageError">El mensaje debe tener al menos 10 caracteres</div>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info animate-on-scroll">
+                    <div class="info-card">
+                        <span class="info-icon">📞</span>
+                        <h3 class="info-title">Teléfonos</h3>
+                        <div class="info-content">
+                            <p><strong>Lima:</strong> <a href="tel:+5112345678">(01) 234-5678</a></p>
+                            <p><strong>Provincias:</strong> <a href="tel:+51800123456">0-800-1-2345</a></p>
+                            <p><strong>Desde celular:</strong> <a href="tel:+511234567">*1234</a></p>
+                            <p><em>Atención 24 horas, todos los días</em></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <span class="info-icon">✉️</span>
+                        <h3 class="info-title">Correos Electrónicos</h3>
+                        <div class="info-content">
+                            <p><strong>Consultas generales:</strong><br>
+                            <a href="mailto:contacto@banconacional.pe">contacto@banconacional.pe</a></p>
+                            <p><strong>Reclamos:</strong><br>
+                            <a href="mailto:reclamos@banconacional.pe">reclamos@banconacional.pe</a></p>
+                            <p><strong>Soporte técnico:</strong><br>
+                            <a href="mailto:soporte@banconacional.pe">soporte@banconacional.pe</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <span class="info-icon">💬</span>
+                        <h3 class="info-title">Chat en Línea</h3>
+                        <div class="info-content">
+                            <p>Disponible en nuestra página web y aplicación móvil</p>
+                            <p><strong>Horario:</strong> Lunes a Domingo<br>8:00 AM - 10:00 PM</p>
+                            <p>Respuesta promedio: 2 minutos</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <span class="info-icon">📱</span>
+                        <h3 class="info-title">Redes Sociales</h3>
+                        <div class="info-content">
+                            <p>Síguenos y mantente informado:</p>
+                            <div style="margin-top: 1rem;">
+                                <a href="https://facebook.com" target="_blank" style="margin-right: 1rem;">📘 Facebook</a><br>
+                                <a href="https://twitter.com" target="_blank" style="margin-right: 1rem;">🐦 Twitter</a><br>
+                                <a href="https://instagram.com" target="_blank" style="margin-right: 1rem;">📷 Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Nuestras Oficinas Principales</h2>
+            <div class="locations-grid">
+                <div class="location-card animate-on-scroll">
+                    <div class="location-image" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="location-overlay">🏢</div>
+                    </div>
+                    <div class="location-content">
+                        <h3 class="location-name">Oficina Principal - Lima</h3>
+                        <div class="location-address">
+                            Av. Javier Prado Este 123<br>
+                            San Isidro, Lima 27<br>
+                            Perú
+                        </div>
+                        <div class="location-hours">
+                            <strong>Horarios:</strong><br>
+                            Lun - Vie: 8:00 AM - 6:00 PM<br>
+                            Sáb: 9:00 AM - 1:00 PM
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card animate-on-scroll">
+                    <div class="location-image" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="location-overlay">🏪</div>
+                    </div>
+                    <div class="location-content">
+                        <h3 class="location-name">Sucursal Miraflores</h3>
+                        <div class="location-address">
+                            Av. Larco 456<br>
+                            Miraflores, Lima 18<br>
+                            Perú
+                        </div>
+                        <div class="location-hours">
+                            <strong>Horarios:</strong><br>
+                            Lun - Vie: 9:00 AM - 7:00 PM<br>
+                            Sáb: 9:00 AM - 2:00 PM
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card animate-on-scroll">
+                    <div class="location-image" style="background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="location-overlay">🏬</div>
+                    </div>
+                    <div class="location-content">
+                        <h3 class="location-name">Centro de Negocios</h3>
+                        <div class="location-address">
+                            Av. El Sol 789<br>
+                            Cusco, Cusco<br>
+                            Perú
+                        </div>
+                        <div class="location-hours">
+                            <strong>Horarios:</strong><br>
+                            Lun - Vie: 8:30 AM - 5:30 PM<br>
+                            Sáb: 9:00 AM - 12:00 PM
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-card animate-on-scroll">
+                    <div class="location-image" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="location-overlay">🏛️</div>
+                    </div>
+                    <div class="location-content">
+                        <h3 class="location-name">Agencia Arequipa</h3>
+                        <div class="location-address">
+                            Calle Mercaderes 321<br>
+                            Arequipa, Arequipa<br>
+                            Perú
+                        </div>
+                        <div class="location-hours">
+                            <strong>Horarios:</strong><br>
+                            Lun - Vie: 8:00 AM - 5:00 PM<br>
+                            Sáb: 9:00 AM - 1:00 PM
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        ¿Cómo puedo abrir una cuenta?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Puedes abrir una cuenta visitando cualquiera de nuestras agencias con tu DNI vigente y un depósito mínimo de S/ 20. También puedes hacerlo online a través de nuestra página web en menos de 10 minutos.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        ¿Cuáles son los horarios de atención?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nuestras agencias atienden de lunes a viernes de 8:00 AM a 6:00 PM, y los sábados de 9:00 AM a 1:00 PM. Nuestros servicios digitales están disponibles 24/7.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        ¿Cómo reporto el robo o pérdida de mi tarjeta?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Llama inmediatamente a nuestra línea de emergencia (01) 234-5678 opción 9, disponible 24 horas. También puedes bloquearla desde nuestra app móvil o banca por internet.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        ¿Qué documentos necesito para un préstamo?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Necesitas DNI vigente, comprobantes de ingresos (3 últimas boletas), declaración jurada de ingresos, comprobante de domicilio y referencias personales. Los requisitos pueden variar según el tipo de préstamo.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        ¿Cómo puedo acceder a la banca por internet?
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Regístrate en nuestra página web con tu número de cuenta y DNI. Recibirás una clave temporal por SMS para completar el proceso. También puedes activarlo en cualquiera de nuestras agencias.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contact -->
+    <section class="emergency-section">
+        <div class="container">
+            <div class="emergency-content">
+                <h2 class="emergency-title">Líneas de Emergencia</h2>
+                <p class="emergency-subtitle">Disponibles las 24 horas para situaciones urgentes</p>
+                
+                <div class="emergency-grid">
+                    <div class="emergency-card animate-on-scroll">
+                        <span class="emergency-icon">🚨</span>
+                        <div class="emergency-service">Bloqueo de Tarjetas</div>
+                        <div class="emergency-phone">*1234</div>
+                        <div class="emergency-desc">Bloqueo inmediato 24/7</div>
+                    </div>
+                    
+                    <div class="emergency-card animate-on-scroll">
+                        <span class="emergency-icon">🔒</span>
+                        <div class="emergency-service">Fraudes</div>
+                        <div class="emergency-phone">0-800-FRAUDE</div>
+                        <div class="emergency-desc">Reporta actividad sospechosa</div>
+                    </div>
+                    
+                    <div class="emergency-card animate-on-scroll">
+                        <span class="emergency-icon">💳</span>
+                        <div class="emergency-service">Consulta de Saldos</div>
+                        <div class="emergency-phone">*456</div>
+                        <div class="emergency-desc">Información instantánea</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Banco Nacional</h3>
+                <p style="color: #ccc; line-height: 1.6; margin-bottom: 1rem;">Tu partner financiero de confianza desde 1970. Construyendo juntos un futuro próspero.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" class="social-link" target="_blank" title="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" class="social-link" target="_blank" title="Twitter">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com" class="social-link" target="_blank" title="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987 6.62 0 11.987-5.367 11.987-11.987C24.014 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.323-1.297C4.198 14.895 3.708 13.744 3.708 12.447s.49-2.448 1.297-3.323c.875-.807 2.026-1.297 3.323-1.297s2.448.49 3.323 1.297c.807.875 1.297 2.026 1.297 3.323s-.49 2.448-1.297 3.323c-.875.807-2.026 1.297-3.323 1.297zm7.83-9.281c-.49 0-.98-.49-.98-.98s.49-.98.98-.98.98.49.98.98-.49.98-.98.98zm-7.83 1.297c-1.297 0-2.448 1.151-2.448 2.448s1.151 2.448 2.448 2.448 2.448-1.151 2.448-2.448-1.151-2.448-2.448-2.448z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="social-link" target="_blank" title="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com" class="social-link" target="_blank" title="YouTube">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Productos</h3>
+                <ul>
+                    <li><a href="servicios.html">Cuentas de Ahorro</a></li>
+                    <li><a href="servicios.html">Cuentas Corrientes</a></li>
+                    <li><a href="servicios.html">Tarjetas de Crédito</a></li>
+                    <li><a href="prestamos.html">Préstamos</a></li>
+                    <li><a href="inversiones.html">Inversiones</a></li>
+                    <li><a href="servicios.html">Seguros</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="servicios.html">Banca por Internet</a></li>
+                    <li><a href="servicios.html">Aplicación Móvil</a></li>
+                    <li><a href="servicios.html">Transferencias</a></li>
+                    <li><a href="servicios.html">Pagos de Servicios</a></li>
+                    <li><a href="servicios.html">Cambio de Moneda</a></li>
+                    <li><a href="contacto.html">Soporte 24/7</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Información</h3>
+                <ul>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="contacto.html">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Tarifario</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Banco Nacional. Todos los derechos reservados. | RUC: 20123456789</p>
+        </div>
+    </footer>
+
+    <script>
+        // Funciones de botones directamente en el HTML
+        function showMoreInfo(serviceType) {
+            alert('Información: ' + serviceType + ' - Contáctanos para más detalles');
+        }
+        
+        function showComparison(serviceType) {
+            alert('Comparación: ' + serviceType + ' - Visita nuestras oficinas');
+        }
+        
+        function showTutorial(serviceType) {
+            alert('Tutorial: ' + serviceType + ' - Guía paso a paso disponible');
+        }
+        
+        function showDemo(serviceType) {
+            alert('Demo: ' + serviceType + ' - Demostración interactiva');
+        }
+        
+        function showSimulator(type) {
+            alert('Simulador: ' + type + ' - Calculadora disponible');
+        }
+        
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            if (navMenu) {
+                navMenu.classList.toggle('active');
+            }
+        }
+        
+        console.log('✅ Funciones de botones cargadas en contacto.html');
+    </script>
+    <script src="index.js"></script>
+    <script src="contacto.js"></script>
+</body>
+</html>

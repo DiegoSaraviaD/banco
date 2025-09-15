@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Nacional - Banca en línea</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🏦</div>
+                Banco Nacional
+            </a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="active">Inicio</a></li>
+                    <li class="nav-item"><a href="servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a href="prestamos.html">Préstamos</a></li>
+                    <li class="nav-item"><a href="inversiones.html">Inversiones</a></li>
+                    <li class="nav-item"><a href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a href="#" class="login-btn">Ingresar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Banca digital que evoluciona contigo</h1>
+                <p>Descubre una experiencia bancaria completamente nueva. Segura, rápida y diseñada para tu estilo de vida digital.</p>
+                <div class="hero-buttons">
+                    <a href="servicios.html" class="btn btn-primary">Conoce nuestros servicios</a>
+                    <a href="#" class="btn btn-secondary">Abrir cuenta</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-card">
+                    <h3 class="card-title">Acceso rápido</h3>
+                    <div class="quick-access">
+                        <button class="quick-btn">💳<br>Consultar saldos</button>
+                        <button class="quick-btn">💸<br>Transferencias</button>
+                        <button class="quick-btn">📱<br>Pagar servicios</button>
+                        <button class="quick-btn">🏦<br>Ubicar agencia</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">Productos y servicios</h2>
+                <p class="section-subtitle animate-on-scroll">Soluciones financieras diseñadas para cada etapa de tu vida</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll" onclick="location.href='servicios.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">💳</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Cuentas y Tarjetas</h3>
+                        <p class="service-description">Cuentas de ahorro y corriente con beneficios exclusivos. Tarjetas de crédito y débito para todas tus necesidades.</p>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll" onclick="location.href='prestamos.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">🏠</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Créditos</h3>
+                        <p class="service-description">Préstamos hipotecarios, vehiculares y personales con las mejores tasas del mercado y condiciones flexibles.</p>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll" onclick="location.href='inversiones.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1642790106117-e829e14a795f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">📈</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Inversiones</h3>
+                        <p class="service-description">Haz crecer tu dinero con nuestros fondos mutuos, depósitos a plazo y productos de inversión especializados.</p>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll" onclick="location.href='servicios.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">🛡️</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Seguros</h3>
+                        <p class="service-description">Protege lo que más valoras con nuestros seguros de vida, salud, hogar y vehículos con cobertura integral.</p>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll" onclick="location.href='servicios.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">📱</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Banca Digital</h3>
+                        <p class="service-description">Realiza todas tus operaciones desde tu celular o computadora, las 24 horas del día, los 7 días de la semana.</p>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll" onclick="location.href='servicios.html'">
+                    <div class="service-image" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="service-overlay">🏢</div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Empresas</h3>
+                        <p class="service-description">Soluciones corporativas integrales para el crecimiento de tu empresa con productos especializados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-on-scroll">¿Por qué elegir Banco Nacional?</h2>
+                <p class="section-subtitle animate-on-scroll">Más de 50 años construyendo confianza</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Máxima seguridad</h3>
+                    <p class="feature-description">Tecnología de encriptación de última generación y sistemas de protección multicapa para tu tranquilidad.</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Respuesta inmediata</h3>
+                    <p class="feature-description">Transferencias instantáneas y procesamiento de operaciones en tiempo real, las 24 horas.</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">Reconocimiento</h3>
+                    <p class="feature-description">Banco más confiable del país por 5 años consecutivos según encuestas de satisfacción al cliente.</p>
+                </div>
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">🌎</div>
+                    <h3 class="feature-title">Cobertura nacional</h3>
+                    <p class="feature-description">Más de 500 agencias y 2,000 cajeros automáticos en todo el país para estar siempre cerca de ti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>¿Listo para comenzar?</h2>
+                <p>Únete a más de 2 millones de clientes que confían en nosotros</p>
+                <a href="contacto.html" class="cta-button">Abrir cuenta ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Banco Nacional</h3>
+                <p style="color: #ccc; line-height: 1.6; margin-bottom: 1rem;">Tu partner financiero de confianza desde 1970. Construyendo juntos un futuro próspero.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" class="social-link" target="_blank" title="Facebook">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" class="social-link" target="_blank" title="Twitter">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com" class="social-link" target="_blank" title="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 6.62 5.367 11.987 11.988 11.987 6.62 0 11.987-5.367 11.987-11.987C24.014 5.367 18.637.001 12.017.001zM8.449 16.988c-1.297 0-2.448-.49-3.323-1.297C4.198 14.895 3.708 13.744 3.708 12.447s.49-2.448 1.297-3.323c.875-.807 2.026-1.297 3.323-1.297s2.448.49 3.323 1.297c.807.875 1.297 2.026 1.297 3.323s-.49 2.448-1.297 3.323c-.875.807-2.026 1.297-3.323 1.297zm7.83-9.281c-.49 0-.98-.49-.98-.98s.49-.98.98-.98.98.49.98.98-.49.98-.98.98zm-7.83 1.297c-1.297 0-2.448 1.151-2.448 2.448s1.151 2.448 2.448 2.448 2.448-1.151 2.448-2.448-1.151-2.448-2.448-2.448z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" class="social-link" target="_blank" title="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com" class="social-link" target="_blank" title="YouTube">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Productos</h3>
+                <ul>
+                    <li><a href="servicios.html">Cuentas de Ahorro</a></li>
+                    <li><a href="servicios.html">Cuentas Corrientes</a></li>
+                    <li><a href="servicios.html">Tarjetas de Crédito</a></li>
+                    <li><a href="prestamos.html">Préstamos</a></li>
+                    <li><a href="inversiones.html">Inversiones</a></li>
+                    <li><a href="servicios.html">Seguros</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Servicios</h3>
+                <ul>
+                    <li><a href="servicios.html">Banca por Internet</a></li>
+                    <li><a href="servicios.html">Aplicación Móvil</a></li>
+                    <li><a href="servicios.html">Transferencias</a></li>
+                    <li><a href="servicios.html">Pagos de Servicios</a></li>
+                    <li><a href="servicios.html">Cambio de Moneda</a></li>
+                    <li><a href="contacto.html">Soporte 24/7</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Información</h3>
+                <ul>
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                    <li><a href="contacto.html">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Tarifario</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Banco Nacional. Todos los derechos reservados. | RUC: 20123456789</p>
+        </div>
+    </footer>
+
+    <script>
+        // Funciones de botones directamente en el HTML
+        function showMoreInfo(serviceType) {
+            alert('Información: ' + serviceType + ' - Contáctanos para más detalles');
+        }
+        
+        function showComparison(serviceType) {
+            alert('Comparación: ' + serviceType + ' - Visita nuestras oficinas');
+        }
+        
+        function showTutorial(serviceType) {
+            alert('Tutorial: ' + serviceType + ' - Guía paso a paso disponible');
+        }
+        
+        function showDemo(serviceType) {
+            alert('Demo: ' + serviceType + ' - Demostración interactiva');
+        }
+        
+        function showSimulator(type) {
+            alert('Simulador: ' + type + ' - Calculadora disponible');
+        }
+        
+        function toggleMobileMenu() {
+            const navMenu = document.getElementById('navMenu');
+            if (navMenu) {
+                navMenu.classList.toggle('active');
+            }
+        }
+        
+        console.log('✅ Funciones de botones cargadas en index.html');
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>
